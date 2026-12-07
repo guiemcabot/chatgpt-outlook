@@ -2,7 +2,7 @@
 <OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
  xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes"
- xsi:type="TaskPaneApp">
+ xsi:type="MailApp">
  <Id>4d8c6b7e-9f31-4c12-a1b8-2e5f7c9d0a31</Id>
  <Version>1.0.0.0</Version>
  <ProviderName>Complemento personal</ProviderName>
